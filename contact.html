@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Peternakan Eikaf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🐔 Peternakan Eikaf</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="contact.html" class="active">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p>Ada pertanyaan atau ingin melakukan pemesanan? Kami siap membantu Anda</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <div class="info-item">
+                        <h4>📍 Alamat</h4>
+                        <p>Jl. Setia Budi<br>Kelurahan Medan Selayang, Kec. Medan tuntutan<br>Medan, Sumatra Utara 50269</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📞 Telepon / WhatsApp</h4>
+                        <p>0812-3456-7890<br>024-7601234</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>✉️ Email</h4>
+                        <p>info@peternakan-eikaf.com<br>pemesanan@peternakan-eikaf.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>🕐 Jam Operasional</h4>
+                        <p>Senin - Sabtu: 07.00 - 17.00 WIB<br>Minggu: 07.00 - 12.00 WIB</p>
+                    </div>
+
+                    <div class="location-map">
+                        <h4>Lokasi Peternakan</h4>
+                        <img src="assets/lokasi.jpg" alt="Lokasi Peternakan Maju Jaya" class="location-img">
+                        <p class="small-text">Peternakan Eikaf<br>Medan, Sumatra Utara</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap *</label>
+                            <input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap Anda">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="contoh@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telepon">Nomor Telepon</label>
+                            <input type="tel" id="telepon" name="telepon" placeholder="08xx-xxxx-xxxx">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subjek">Subjek</label>
+                            <select id="subjek" name="subjek">
+                                <option value="">-- Pilih Subjek --</option>
+                                <option value="pemesanan">Pemesanan</option>
+                                <option value="konsultasi">Konsultasi</option>
+                                <option value="kerjasama">Kerjasama</option>
+                                <option value="komplain">Komplain</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pesan">Pesan *</label>
+                            <textarea id="pesan" name="pesan" rows="6" required placeholder="Tulis pesan atau pertanyaan Anda di sini..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Kirim Pesan</button>
+                        <p class="form-note">* Wajib diisi</p>
+                    </form>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <h3>Pertanyaan yang Sering Diajukan</h3>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>Apakah tersedia layanan COD?</h4>
+                        <p>Ya, kami melayani COD untuk area Semarang kota dengan minimal pembelian tertentu.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Berapa lama pengiriman luar kota?</h4>
+                        <p>Pengiriman luar kota biasanya memakan waktu 1-3 hari tergantung lokasi tujuan.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Apakah bisa pesan untuk hari yang sama?</h4>
+                        <p>Bisa, untuk pemesanan sebelum jam 10 pagi bisa dikirim di hari yang sama (area medan).</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Bagaimana cara pembayarannya?</h4>
+                        <p>Kami menerima pembayaran tunai, transfer bank, dan pembayaran digital (OVO, GoPay, Dana).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Peternakan Eikaf. Semua hak dilindungi.</p>
+            <p>Jl. Setia Budi, Medan | Telp: 0812-3456-7890</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Terima kasih! Pesan Anda telah dikirim. Kami akan segera menghubungi Anda.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
